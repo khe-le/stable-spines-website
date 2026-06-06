@@ -1,0 +1,10 @@
+node_modules/
+temporary screenshots/
+.DS_Store
+.agents/
+skills-lock.json
+claude.md
+details.txt
+website_inspo_1.png
+website_inspo_2.png
+website_inspo_3.webp
